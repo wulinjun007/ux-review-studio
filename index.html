@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UX Review · 游戏 UX 与车载 HMI 作品集诊断</title>
+<meta name="description" content="用 10 个维度、40 个检查项，梳理游戏 UX 和车载 HMI 项目中的个人贡献与设计证据。生成修改计划，查阅诊断示例和国际设计资源。">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><script defer src="data.js"></script><script defer src="app.js"></script></head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="#home"><img src="mark.svg" width="32" height="32" alt="">UX Review</a>
+<nav id="nav"><a href="#home">概览</a><a href="#cases">诊断示例</a><a href="#plans">服务与价格</a><a href="#library">资源库</a><a href="#faq">常见问题</a></nav>
+<button class="blue small" data-test>免费自测</button><button id="menu" aria-label="展开或收起导航" aria-controls="nav" aria-expanded="false"><i></i><i></i></button></div></header>
+<main>
+<section class="hero" id="home">
+<h1>游戏 UX 与 HMI 作品集诊断</h1>
+<p>看清项目里的证据缺口，<br class="mobile">找到最值得先改的三件事。</p>
+<div class="actions"><button class="blue" data-test>开始免费自测</button><a class="link" href="#cases">查看诊断示例</a></div>
+<img src="hero.webp" class="show" alt="手柄、展示蓝色科幻游戏场景的笔记本电脑和银色概念车" width="1984" height="800" fetchpriority="high">
+</section>
+<section class="slab gray" id="cases"><div class="wrap">
+<div class="sectionhead"><h2>诊断示例</h2><div class="tabs" id="caseTabs"></div></div>
+<div id="example"></div>
+</div></section>
+<section class="slab" id="plans"><div class="wrap">
+<h2>人工诊断服务</h2><p class="lead">根据材料范围和修改轮次，比较五种试售方案。当前可生成申请单，暂未开放在线预约和付款。</p>
+<div id="tiers"></div><div id="offer"></div>
+<div class="steps"><div><b>01　准备材料</b>选一个目标岗位，提交前先核对展示权限，隐去公司和用户信息。</div><div><b>02　确认范围</b>确认诊断师、书面约定和付款后，材料齐备并约定开工日，再计算交付时间。</div><div><b>03　按计划修改</b>你负责改稿。含复评的方案按原问题逐项检查，记录已解决和待补充的证据。</div></div>
+</div></section>
+<section class="slab gray" id="library"><div class="wrap">
+<div class="sectionhead"><h2>全球设计资源库</h2><input id="search" type="search" placeholder="搜索项目、机构或关键词" aria-label="搜索资源"></div>
+<div id="filters" class="tabs"></div><div id="list"></div>
+<details id="ranking"><summary>GitHub 设计项目热度榜 · 前 20</summary>
+<p>2026 年 12 月 13 日在 GitHub 检索 <code>topic:ux-design fork:false archived:false</code>，共 3,648 项。按 Star 数降序取前 20 项，保留低相关结果供复查。热度不能证明专业质量或招聘价值。<a href="https://api.github.com/search/repositories?q=topic%3Aux-design%20fork%3Afalse%20archived%3Afalse&amp;sort=stars&amp;order=desc&amp;per_page=20" target="_blank" rel="noopener">查看实时查询 ↗</a></p>
+<div id="repos"></div></details>
+</div></section>
+<section class="slab" id="faq"><div class="wrap narrow"><h2>常见问题</h2>
+<details><summary>评分怎么计算？</summary><p>自测仅针对一份项目及其入口页。共 10 个维度，每维 4 项。未展示、部分展示、充分展示分别计 0、0.5、1。每维取平均后乘权重，最后加总并保留一位小数。岗位不同，证据要求也不同。分数衡量材料表达程度，不能预测面试或录用。</p><button class="text" data-test>查看全部检查项 ›</button></details>
+<details><summary>没有上线数据，怎么展示设计价值？</summary><p>把你实际做过的方案比较、评审记录、可用性观察和局限讲清楚。把计划验证、事后复盘与当时的真实成果分开。标明未验证的目标，删去没有来源的结果数字。</p></details>
+<details><summary>转车载 HMI，只有游戏项目可以吗？</summary><p>可以用游戏方向先梳理已有能力。准备车载案例时，请明确驾驶或停车、操作者、目标屏幕和任务中断后的恢复路径。没有车载案例时，先做材料适配判断。车载专项人工评审还需确认诊断师和可审阅范围。</p></details>
+<details><summary>怎么准备材料？资料会上传吗？</summary><p>本页只在当前浏览器处理自测和申请单。自测进度保存在本机，可在自测窗口清除。申请单只下载到本地。请勿在公开仓库提交作品、隐私或公司资料。下面是可编辑的 Markdown 模板。</p>
+<div class="downloads"><a download href="T01.md">客户问卷 ↓</a><a download href="T04.md">证据索引 ↓</a><a download href="T08.md">修改路线图 ↓</a><a download href="T09.md">复评差异表 ↓</a></div></details>
+<details><summary>人工诊断能代改吗？可以无限复评吗？</summary><p>诊断师负责指出具体问题、修改动作与验收条件。客户自己完成修改。999 元含一轮复评，1999 元含两轮，每轮最多 10 个改动页。首轮在解释会后 14 天内提交，第二轮在第 30 天前提交。新增项目另行确认。服务方纠正漏项或事实错误不占轮次。</p></details>
+<details><summary>如果取消或延期，费用如何处理？</summary><p>试售方案拟在实质诊断开始前全额退款。开工后按事先书面约定和已合格交付的阶段结算，退回未履行部分。服务方延期会重新确认日期或处理未履行部分的退款。实际下单前需另行书面确认服务、费用、排期与退款条款。</p></details>
+</div></section></main>
+<footer><div class="wrap">UX Review　·　作品集诊断 V1.0 <a href="#home">返回顶部 ↑</a></div></footer>
+<dialog id="panel" aria-labelledby="dt"><header class="dialogbar"><b id="dt"></b><button id="close" aria-label="关闭">×</button></header><div id="inside"></div></dialog>
+</body></html>
